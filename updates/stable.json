@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.2",
+  "version": "1.4.3",
   "channel": "stable",
-  "notes": "# Shamu 1.4.2\n\n- 设置窗口改为即时生效，不再需要「应用修改」「保存」按钮。\n- 启动命令名称可直接编辑；星标只标记默认命令，默认命令不允许删除。\n- 默认命令可以留空，留空时点击启动按钮会提示未设置命令。\n- MCP 命令名优先使用「启动」/「Start」，名称限制 20 个字符；MCP instructions / schema 明确限制，后端同步校验。\n- MCP 命令建议在开头打印项目名分隔块，并尽量设置终端标题，方便区分多个项目的终端。\n- 修复拖动项目卡片释放后回到原位置的动画。\n- 左下角 MCP 卡片完整显示 `127.0.0.1:52501`，与配置 JSON 一致。\n- MCP 配置弹窗新增「重启 MCP」；「复制」改为「复制给 AI」；JSON 可手动选中复制但保持只读。\n- 命令下拉选单中的长名称单行显示，超出宽度用省略号。\n- 新增 Linux x64 / ARM64 安装包（Wails purego）。\n",
-  "publishedAt": "2026-11-09T02:34:43Z",
+  "notes": "# Shamu 1.4.3\n\n- MCP 可以创建、修改和读取项目的图标及底色。项目卡片和编辑弹窗使用相同的显示规则，包括旧图标名、旧配色和自动选取的值。\n- 打开自定义颜色面板时只预览当前底色。实际选色后才修改项目设置。\n- 项目设置可查看和修改项目网址，导入的分类和编辑器 ID 不会与「未分类」及「使用全局设置」混淆。\n- 实际的默认命令显示信息按钮，点击提示「默认命令不能删除」。默认命令为空时，仍可从菜单运行其他命令。\n",
+  "publishedAt": "2026-11-30T09:19:59Z",
   "artifacts": [
     {
-      "url": "https://github.com/WaveF/shamu-updates/releases/download/v1.4.2/Shamu-1.4.2-darwin-arm64.zip",
+      "url": "https://github.com/WaveF/shamu-updates/releases/download/v1.4.3/Shamu-1.4.3-darwin-arm64.zip",
       "platform": "darwin",
       "arch": "arm64",
-      "size": 9685990,
+      "size": 5094819,
       "digestAlgo": "sha512",
-      "digest": "eU2km1gC4dp9ByNfoYhmVlFbMj5/6L74cNobVSn5YrFUVa2Nq0ESIyoZwhvwu09sTtl5ThsfmbkW2Zvf80xE8A==",
+      "digest": "BhnUzO3H1aDcmGkGzgh/Pz8BgjfF3aLf4KqzYdsH+COmWONR4UoOFAx55UFJXtc1xrCPvwyiqB0N+FFON8u8YQ==",
       "signatureAlgo": "ed25519ph",
-      "signature": "nvPihRzelM1cMGkn4XMQFIhLilUWXN7lPhZfsyBF4g5gKau+a1sbHwQnP2wrZxnV3d8//TkMM3wEdGeShtxECQ=="
+      "signature": "YpPcM3b/OZbXD7jqFExD0uD8teKvSNmR3xdqwoFtSYpssTlNWzjaDP5c2lDE8zCwIimTTn0rv4dZThO6uIMKCQ=="
     },
     {
-      "url": "https://github.com/WaveF/shamu-updates/releases/download/v1.4.2/Shamu-1.4.2-windows-amd64.exe",
+      "url": "https://github.com/WaveF/shamu-updates/releases/download/v1.4.3/Shamu-1.4.3-windows-amd64.exe",
       "platform": "windows",
       "arch": "amd64",
-      "size": 14666752,
+      "size": 14663168,
       "digestAlgo": "sha512",
-      "digest": "JVwvwOOokHeIxQ4DwGx9n3nToOdlR810Ul3aUsmQTv3QVF0ArNZpwW4XMgVA01QPV499FIsHWWJPDhe0Sd6pKg==",
+      "digest": "mZW0mEQ+vDvaHVuBWxEsg6p32JH1sivGMR1a8ajK4lMauAdMVrnpKTJOM1aOZ5VilwhiDM33vrm5cGl5/wzMuw==",
       "signatureAlgo": "ed25519ph",
-      "signature": "hb3goNTowvJzySbahp362m42JhLQ9m4UGEI+p21wL5LkhVv1jIEL9jGf4a307wj3FQxFQg//Fg48TCW0Mq4WAg=="
+      "signature": "WAI+gD8nQhPXo0fRI1XkfZcpXc0aVv9bfYsLRNaGyJTJeWRXMN6IFpZBbF25XeCabv6VJJG/j+gU30wq+ytwDA=="
     },
     {
-      "url": "https://github.com/WaveF/shamu-updates/releases/download/v1.4.2/Shamu-1.4.2-windows-arm64.exe",
+      "url": "https://github.com/WaveF/shamu-updates/releases/download/v1.4.3/Shamu-1.4.3-windows-arm64.exe",
       "platform": "windows",
       "arch": "arm64",
-      "size": 13639680,
+      "size": 13635072,
       "digestAlgo": "sha512",
-      "digest": "jRcFtLybiSsGs5oOEyTzWEAUog5mg/9hp1Fb8yOLa4bOdCz2Atcj6dPZpQRrKVetRw/uUagM8IaTl604QhiX6A==",
+      "digest": "gjxemHbSSZXmmN3KxGcMR11TGxv2espYPGUSzd8wHYf53nRzvQgsqSk88tIUWZg6UnAY9Oj0DAX6tYfffoHmyw==",
       "signatureAlgo": "ed25519ph",
-      "signature": "sAkDwbPQ3EHC4tJg5fZQljfNbE60Cg5IYgHBuUQ7lIBVSzTbIqK69QmFO9ibE8IBN/IXj56fy66HbYPtuRWzCg=="
+      "signature": "QblM4iOijBSCE86qgSZcXVRgfSkE30izwySii1nLE9FSmEtq8Vwxg2ycR6Qc06CiFD3iKHKz/fZjsA4pne+xCA=="
     }
   ]
 }
